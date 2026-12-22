@@ -1,0 +1,8 @@
+torch
+transformers
+sacrebleu
+pandas
+numpy
+matplotlib
+scikit-learn
+tqdm
